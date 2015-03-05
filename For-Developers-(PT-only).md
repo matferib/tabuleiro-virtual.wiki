@@ -1,10 +1,10 @@
-# Informações Gerais Para Desenvolvedores do Tabuleiro
+# Informações Gerais Para Desenvolvedores do Tabuleiro #
 
-## Introdução
+## Introdução ##
 
 Aqui se encontram informações sobre como compilar o tabuleiro, notas da arquitetura e protocolos.
 
-## Pré-Requisitos=
+## Pré-Requisitos ##
 
 O ambiente de compilação foi feito baseado em SCons. O código é todo escrito em C++(necessário suporte a C++11) e alguns arquivos em proto. 
 
@@ -17,7 +17,7 @@ O tabuleiro virtual requer as seguintes bibliotecas:
 Opcionalmente, pode-se usar também para logs:
   * Google Glog.
 
-## Para os Bravos
+## Para os Bravos ##
 
 O tabuleiro foi compilado no Linux, MacOS e Cygwin sem maiores problemas. No windows, usando MinGW32 foi mais complicado por causa das dependências. Todas as bibliotecas devem ser compiladas por MinGW, inclusive o QT. Eu tive problema com o plugin de GIF do QT, portando compilei o QT estaticamente.
 
@@ -43,7 +43,7 @@ include/time.h:129
     //#ifndef __STRICT_ANSI__
     #if 1
 
-## Detalhes
+## Detalhes ##
 
 Crie um arquivo local.Sconscript com suas configurações locais.
 Exemplo de local.SConscript. O 
@@ -55,6 +55,6 @@ Exemplo de local.SConscript. O
                        env['QT_CPPPATH'] + '/QtCore',
                        env['QT_CPPPATH'] + '/QtOpenGL',]
 
-## Versão Android e IOS
+## Versão Android e IOS ##
 
 Veja NOTAS_*txt na raiz do fonte.
