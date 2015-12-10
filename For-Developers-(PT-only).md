@@ -27,7 +27,7 @@ http://qt-project.org/wiki/How_to_build_a_static_Qt_version_for_Windows_with_gcc
 Não é necessário compilar o QT todo: apenas QtOpenGL, QtGui e QtCore. Para compilar só esses componentes, pode-se usar:
 
     make sub-core sub-opengl sub-gui sub-moc sub-rcc ou
-    make sub-tools-bootstrap sub-uic sub-moc sub-corelib sub-opengl sub-gui sub-rcc
+    make sub-tools-bootstrap sub-uic sub-moc sub-corelib sub-gui sub-opengl sub-rcc
 
 No caso do boost, deve-se compilar system, filesystem, chrono, timer. Para compilar boost com mingw, devem-se fazer os seguintes comandos (dentro de um shell msys do mingw):
 
